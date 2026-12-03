@@ -10,6 +10,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://vetcare.bg/blog/dnevnik-vlp</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://vetcare.bg/blog/images/dnevnik-vlp.jpg?v=42003b4824</image:loc>
+      <image:title>Отворена кутия с лекарства, флакони и подреден дневник върху бюро в клиника</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://vetcare.bg/blog/dnevnitsi-v-klinikata</loc>
     <lastmod>2026-11-10</lastmod>
     <image:image>
@@ -19,7 +27,7 @@
   </url>
   <url>
     <loc>https://vetcare.bg/blog</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://vetcare.bg/blog/napomnyane-za-revaksinatsiya</loc>
