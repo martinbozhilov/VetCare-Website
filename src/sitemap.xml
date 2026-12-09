@@ -3,26 +3,70 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vetcare.bg/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <image:image>
       <image:loc>https://vetcare.bg/assets/images/rex-kolaj.png</image:loc>
       <image:title>Рекс - кучето, заради което създадохме VetCare</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://vetcare.bg/blog/dnevnitsi-v-klinikata</loc>
+    <lastmod>2026-11-10</lastmod>
+    <image:image>
+      <image:loc>https://vetcare.bg/blog/images/dnevnitsi-v-klinikata.jpg?v=58773b2aa0</image:loc>
+      <image:title>Подредени дневници, хладилник с ваксини и термометър в светла клиника</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://vetcare.bg/blog</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://vetcare.bg/blog/napomnyane-za-revaksinatsiya</loc>
+    <lastmod>2026-11-17</lastmod>
+    <image:image>
+      <image:loc>https://vetcare.bg/blog/images/napomnyane-za-revaksinatsiya.jpg?v=b9dc635fc3</image:loc>
+      <image:title>Забравен сив флакон и смачкана бележка вляво, подредени ваксини, пясъчен часовник и плик с камбанка вдясно, на тюркоазен фон</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vetcare.bg/blog/proverka-ot-babh</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://vetcare.bg/blog/images/proverka-ot-babh.jpg?v=e05da49a2c</image:loc>
+      <image:title>Подредено бюро с лаптоп, календар с повтарящи се отметки, малък хладилник с флакони и папка</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vetcare.bg/blog/sklad-v-klinikata</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://vetcare.bg/blog/images/sklad-v-klinikata.jpg?v=d9eafe657d</image:loc>
+      <image:title>Разхвърляни сиви кутии с лекарства и подреден шкаф с цветни кутии до малък хладилник с флакони</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://vetcare.bg/blog/smyana-na-softuer</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-11-09</lastmod>
     <image:image>
       <image:loc>https://vetcare.bg/blog/images/smyana-na-softuer.jpg?v=c7d10b12d0</image:loc>
       <image:title>Подредени папки с картони до лаптоп</image:title>
     </image:image>
   </url>
   <url>
+    <loc>https://vetcare.bg/blog/softuer-za-veterinarna-klinika</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image>
+      <image:loc>https://vetcare.bg/blog/images/softuer-za-veterinarna-klinika.jpg?v=cb7c05720d</image:loc>
+      <image:title>Отметнат списък за проверка до лаптоп, картони и кутии от склада на тюркоазен фон</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vetcare.bg/legal</loc>
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
     <loc>https://vetcare.bg/privacy.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-11-13</lastmod>
   </url>
 </urlset>

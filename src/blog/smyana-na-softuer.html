@@ -67,11 +67,13 @@
     "inLanguage": "bg",
     "author": {
       "@type": "Organization",
+      "@id": "https://vetcare.bg/#organization",
       "name": "VetCare",
       "url": "https://vetcare.bg"
     },
     "publisher": {
       "@type": "Organization",
+      "@id": "https://vetcare.bg/#organization",
       "name": "VetCare",
       "url": "https://vetcare.bg",
       "logo": {
@@ -140,6 +142,7 @@
         <a href="/blog" class="vc-article-back"><i class="ti ti-arrow-left" aria-hidden="true"></i>Всички статии</a>
         <h1 class="vc-article-title">Как да смените софтуера в клиниката, без да загубите данни</h1>
         <p class="vc-article-meta"><time datetime="2026-11-06">6 ноември 2026</time></p>
+        <ul class="vc-article-tags" role="list" aria-label="Теми"><li class="vc-article-tag">миграция</li></ul>
       </div>
 
       <div class="vc-article-cover">
@@ -222,6 +225,20 @@
             <span class="vc-footer-logo-text"><span class="vc-footer-logo-name">VetCare</span><span class="vc-footer-logo-sub">VETERINARY SOFTWARE</span></span>
           </div>
           <p class="vc-footer-tagline">Софтуер за ветеринарни клиники. Основните функции са безплатни.</p>
+          <ul class="vc-footer-social">
+            <li>
+              <a href="https://www.facebook.com/vetcare.bg" target="_blank" rel="noopener" class="vc-social-btn"
+                aria-label="VetCare във Facebook (нов раздел)"><i class="ti ti-brand-facebook" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/company/vetcare-bg" target="_blank" rel="noopener" class="vc-social-btn"
+                aria-label="VetCare в LinkedIn (нов раздел)"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@vetcarebg" target="_blank" rel="noopener" class="vc-social-btn"
+                aria-label="VetCare в YouTube (нов раздел)"><i class="ti ti-brand-youtube" aria-hidden="true"></i></a>
+            </li>
+          </ul>
         </div>
         <nav class="vc-footer-nav" aria-label="Навигация">
           <span class="vc-footer-nav-heading">Навигация</span>
@@ -244,6 +261,10 @@
         <span>© <span x-text="new Date().getFullYear()">2026</span> VetCare</span>
         <span class="vc-footer-sep" aria-hidden="true">·</span>
         <a href="/privacy.html" class="vc-footer-legal-link">Поверителност и бисквитки</a>
+        <span class="vc-footer-sep" aria-hidden="true">·</span>
+        <a href="/legal#obshti-usloviya" class="vc-footer-legal-link">Общи условия</a>
+        <span class="vc-footer-sep" aria-hidden="true">·</span>
+        <a href="/legal" class="vc-footer-legal-link">Правна информация</a>
         <span class="vc-footer-sep" aria-hidden="true">·</span>
         <button type="button" @click="openConsent()" class="vc-footer-cookie-btn">Управление на бисквитките</button>
       </div>
