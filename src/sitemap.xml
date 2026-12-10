@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vetcare.bg/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <image:image>
       <image:loc>https://vetcare.bg/assets/images/rex-kolaj.png</image:loc>
       <image:title>Рекс - кучето, заради което създадохме VetCare</image:title>
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://vetcare.bg/blog/proverka-ot-babh</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image>
       <image:loc>https://vetcare.bg/blog/images/proverka-ot-babh.jpg?v=e05da49a2c</image:loc>
       <image:title>Подредено бюро с лаптоп, календар с повтарящи се отметки, малък хладилник с флакони и папка</image:title>
@@ -75,6 +75,6 @@
   </url>
   <url>
     <loc>https://vetcare.bg/privacy.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>
