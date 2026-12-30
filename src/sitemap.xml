@@ -26,8 +26,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://vetcare.bg/blog/hospitalizatsiya</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://vetcare.bg/blog/images/hospitalizatsiya.jpg?v=fa677ef1dc</image:loc>
+      <image:title>Подредена клетка за стационар с одеялце, а до нея клипборд с лист за наблюдение, часовник и флакони</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://vetcare.bg/blog</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://vetcare.bg/blog/napomnyane-za-revaksinatsiya</loc>
