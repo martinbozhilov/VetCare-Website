@@ -107,6 +107,6 @@ VetCare не подава отчета. Напомнянето пази срок
 - <small>Наредба № 42 от 12.12.2008 г. на министъра на земеделието и храните (ДВ бр. 1/2009, изм. ДВ бр. 85/2023), чл. 9 - [mzh.government.bg](https://www.mzh.government.bg/media/filer_public/2023/10/12/naredba__42_ot_12_dekemvri_2008_g_za_iziskvaniiat.pdf)</small>
 - <small>Наредба № 24 от 7.09.2010 г. (ДВ бр. 73/2010), чл. 10, 27, 28 и 30 - [копие на ДВ във FAOLEX](https://faolex.fao.org/docs/pdf/bul190119.pdf); изменение с ДВ бр. 17/2015 - [копие на ДВ във FAOLEX](https://faolex.fao.org/docs/pdf/bul190120.pdf)</small>
 - <small>Закон за контрол върху наркотичните вещества и прекурсорите, чл. 3, ал. 2 - [копие във FAOLEX](https://faolex.fao.org/docs/pdf/bul190102.pdf)</small>
-- <small>Закон за изменение и допълнение на Закона за ветеринарномедицинската дейност (ДВ бр. 23/2024), § 20, чл. 301 - Държавен вестник</small>
+- <small>Закон за ветеринарномедицинската дейност, чл. 301 (нов - ДВ бр. 23/2024), в редакцията до ДВ бр. 106/2026 - [mzh.government.bg](https://www.mzh.government.bg/media/filer_public/2026/11/25/zakon_za_veterinarnomedicinskata_deynost.pdf)</small>
 - <small>Образец КВМПИДВМС 43 Амбулаторен дневник - [kvmp.bfsa.bg, други образци на документи](https://kvmp.bfsa.bg/index.php/bg/specimen-drugi-obrazci-na-documenti)</small>
 - <small>Проверено на 4 ноември - 2 декември 2026 г.</small>
