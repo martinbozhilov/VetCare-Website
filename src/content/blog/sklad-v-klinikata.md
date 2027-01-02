@@ -111,6 +111,6 @@ tags: склад, регулации
 #### Източници
 
 - <small>Наредба № 42 от 12.12.2008 г. на министъра на земеделието и храните (ДВ бр. 1/2009, изм. ДВ бр. 85/2023), чл. 3, 4 и 9 - [mzh.government.bg](https://www.mzh.government.bg/media/filer_public/2023/10/12/naredba__42_ot_12_dekemvri_2008_g_za_iziskvaniiat.pdf)</small>
-- <small>Закон за изменение и допълнение на Закона за ветеринарномедицинската дейност (ДВ бр. 23/2024), § 20, чл. 301 - Държавен вестник</small>
+- <small>Закон за ветеринарномедицинската дейност, чл. 301 (нов - ДВ бр. 23/2024), в редакцията до ДВ бр. 106/2026 - [mzh.government.bg](https://www.mzh.government.bg/media/filer_public/2026/11/25/zakon_za_veterinarnomedicinskata_deynost.pdf)</small>
 - <small>Регламент за изпълнение (ЕС) 2021/1248 (добра практика за разпространение на ВЛП), чл. 12 и чл. 24 - [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/BG/TXT/?uri=CELEX:32021R1248)</small>
 - <small>Проверено на 7 ноември 2026 г.</small>
